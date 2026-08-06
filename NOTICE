@@ -1,0 +1,35 @@
+drawio-aws-reference
+Copyright 2026 Pat Villarroel
+
+This product includes data derived from draw.io (diagrams.net), developed by
+JGraph Ltd and licensed under the Apache License, Version 2.0.
+
+    https://github.com/jgraph/drawio
+
+Specifically, the stencil identifiers in reference/resicons.txt and the group
+container identifiers documented in reference/groups.md were extracted from:
+
+    src/main/webapp/js/diagramly/sidebar/Sidebar-AWS4.js
+
+No draw.io source code is redistributed here. The extracted data consists of
+shape identifier strings and their associated style attributes.
+
+---
+
+AWS Architecture Icons
+
+This repository does not distribute, redistribute, or reproduce any AWS
+Architecture Icon assets. It documents the string identifiers that draw.io uses
+internally to reference its own implementations of those shapes.
+
+The AWS Architecture Icons themselves are provided by Amazon Web Services under
+their own terms of use, which are separate from and unaffected by the license of
+this repository:
+
+    https://aws.amazon.com/architecture/icons/
+
+"AWS", "Amazon Web Services", and AWS service names are trademarks of Amazon.com,
+Inc. or its affiliates. "draw.io" and "diagrams.net" are trademarks of JGraph
+Ltd. This project is not affiliated with, endorsed by, or sponsored by either
+Amazon Web Services or JGraph Ltd. Those names are used here descriptively, to
+identify the tools this project works with.
